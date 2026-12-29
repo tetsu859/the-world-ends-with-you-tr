@@ -2,7 +2,7 @@
 
 Nintendo DS oyunu **The World Ends With You** (ABD) için ticari olmayan, tam Türkçe hayran çevirisi. İngilizceden çevrildi.
 
-**Sürüm:** v1.0, 28.12.2026
+**Sürüm:** v1.0.1, 29.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
@@ -22,7 +22,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Avrupa ve Japonya baskıları (Japonya'daki adı *Subarashiki Kono Sekai*) ve önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosya: 134.217.728 bayt, SHA-1 `e25021a223a632eae25e8a0bc9abbfa0edfbb7e8`
+Yamalandıktan sonra çıkan dosya: 134.217.728 bayt, SHA-1 `f069ebf64d8bbd57d8e86392669a21ba55d8cc36`
 
 ## İndirme
 
@@ -45,7 +45,7 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "World Ends with You, The (USA).nds" "The World Ends With You TR v1.0.xdelta" "The World Ends With You (TR).nds"
+xdelta3 -d -s "World Ends with You, The (USA).nds" "The World Ends With You TR v1.0.1.xdelta" "The World Ends With You (TR).nds"
 ```
 
 ## Neler çevrildi
@@ -97,7 +97,7 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 ## Test
 
-Bütün metinler kutusuna göre ölçüldü, 16.621 konuşma oyunun kendi balonunda tek tek açıldı; taşan ya da kesilen satır çıkmadı. Yirmi hikâye sahnesi baştan sona izlendi, donma olmadı. Açılış, telefon menüsü, rozetler, dükkânlar, yardım sayfaları, kayıt ve geri yükleme, savaş ekranı, bir Tin Pin maçı, gün kartları, bölüm sonları ve yer adları görüldü. Savaş sonucundaki seviye ve bonus yazıları, Tin Pin'in çoklu oyun ekranları ve KAZIMA, TARAMA gibi birkaç küçük saha yazısı oyunda görülemedi.
+Bütün metinler kutusuna göre ölçüldü, 16.621 konuşma oyunun kendi balonunda tek tek açıldı. Oyunun 1.671 sahnesinden 1.561'i tek tek oynatıldı, kalan 110'unda söz yok; çeviriden kaynaklanan donma çıkmadı, bulunan kesik satırlar v1.0.1'de düzeldi. Açılış, telefon menüsü, rozetler, eşyalar, dükkânlar, yardım sayfaları, kayıt ve geri yükleme, savaş ve sonuç ekranı, bir Tin Pin maçı, gün kartları, bölüm sonları ve jenerik görüldü. v1.0'da alınmış kayıt v1.0.1'de açıldı. Tin Pin'in çoklu oyun ekranları ve birkaç menü yazısı oyunda görülemedi.
 
 ## Kayıt dosyası
 
@@ -115,6 +115,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v1.0.1** (29.12.2026): Azraillerin istediği eşyalar Türkçe adıyla, boş çıkan sorular ve birkaç resim düzeldi
 - **v1.0** (28.12.2026): ilk sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.
@@ -137,4 +138,5 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Pokémon Black | v1.0 | [pokemon-black-tr](https://github.com/tetsu859/pokemon-black-tr) |
 | Phoenix Wright: Ace Attorney | v1.0 | [ace-attorney-tr](https://github.com/tetsu859/ace-attorney-tr) |
 | Inazuma Eleven | v1.0.1 | [inazuma-eleven-tr](https://github.com/tetsu859/inazuma-eleven-tr) |
-| The World Ends With You | v1.0 | [the-world-ends-with-you-tr](https://github.com/tetsu859/the-world-ends-with-you-tr) |
+| The World Ends With You | v1.0.1 | [the-world-ends-with-you-tr](https://github.com/tetsu859/the-world-ends-with-you-tr) |
+| Transformers Prime | v1.0 | [transformers-prime-tr](https://github.com/tetsu859/transformers-prime-tr) |
